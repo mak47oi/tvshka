@@ -1,7 +1,7 @@
 {
-  "versionCode": 20,
-  "versionName": "0.9.1",
-  "apkUrl": "https://raw.githubusercontent.com/mak47oi/tvshka/main/releases/TVSHKA_0.9.1.apk",
-  "sha256": "0e7b0d86f350b5a57d23cc649bf487db0e6b00dd34d3f1eb02559bb2ee573036",
-  "notes": "Убраны панель и источник «Встроенный плейлист». При первом запуске по-прежнему подключается «ТВшка · Проверенный»; свой плейлист загружается файлом или ссылкой на экране «Плейлист»."
+  "versionCode": 21,
+  "versionName": "0.9.2",
+  "apkUrl": "https://raw.githubusercontent.com/mak47oi/tvshka/main/releases/TVSHKA_0.9.2.apk",
+  "sha256": "168a0fdb46293e2d60272b319813a087978c3d163f5a67fbf74fb81573fce7e8",
+  "notes": "На экране «Плейлист» добавлена кнопка «Загрузить с карты»: загружает playlist.m3u из папки приложения на карте без системного файлового менеджера. Если файлового менеджера нет, «Выбрать файл…» подсказывает этот способ или ссылку."
 }
