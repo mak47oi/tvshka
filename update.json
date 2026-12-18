@@ -1,7 +1,7 @@
 {
-  "versionCode": 17,
-  "versionName": "0.8.1",
-  "apkUrl": "https://raw.githubusercontent.com/mak47oi/shchelkun-tv/main/releases/Shchelkun_0.8.1.apk",
-  "sha256": "210238709c80b138fea924c8844e75e098c13e2ed07a09638074661fa662fb6e",
-  "notes": "Экран «О программе»: версия, проверка обновлений и список изменений. В шапке — иконка-маскот. Исправлен начальный фокус кнопки «Проверить обновления» для пульта."
+  "versionCode": 18,
+  "versionName": "0.8.2",
+  "apkUrl": "https://raw.githubusercontent.com/mak47oi/shchelkun-tv/main/releases/Shchelkun_0.8.2.apk",
+  "sha256": "7916159b58cd0e23e39cc025224933c174a1a1449ed61b027570db382657dc31",
+  "notes": "Экран «О программе»: версия, проверка обновлений и список изменений. В шапке — иконка-маскот вместо текста. Кнопка «Проверить обновления» сразу получает фокус для пульта."
 }
