@@ -1,7 +1,7 @@
 {
-  "versionCode": 19,
-  "versionName": "0.9.0",
-  "apkUrl": "https://raw.githubusercontent.com/mak47oi/tvshka/main/releases/TVSHKA_0.9.0.apk",
-  "sha256": "9e751b51aababab59c044549fa51b27b381edd89e048d45dc09c1b5cea8173b8",
-  "notes": "Приложение переименовано в «ТВшка» (TVSHKA): новый логотип, баннер и иконка. Дизайн, избранное, плейлисты и настройки сохранены. Новые адреса релизов и проверенного плейлиста."
+  "versionCode": 20,
+  "versionName": "0.9.1",
+  "apkUrl": "https://raw.githubusercontent.com/mak47oi/tvshka/main/releases/TVSHKA_0.9.1.apk",
+  "sha256": "0e7b0d86f350b5a57d23cc649bf487db0e6b00dd34d3f1eb02559bb2ee573036",
+  "notes": "Убраны панель и источник «Встроенный плейлист». При первом запуске по-прежнему подключается «ТВшка · Проверенный»; свой плейлист загружается файлом или ссылкой на экране «Плейлист»."
 }
