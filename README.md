@@ -5,7 +5,7 @@
 
 ## Установка
 
-1. Скачайте APK: https://raw.githubusercontent.com/mak47oi/shchelkun-tv/main/releases/Shchelkun_0.8.0.apk (или зеркало https://lampa.mak47.ru/tv/).
+1. Скачайте APK: https://raw.githubusercontent.com/mak47oi/shchelkun-tv/main/releases/Shchelkun_0.8.1.apk (или зеркало https://lampa.mak47.ru/tv/).
 2. На телевизоре/приставке разрешите установку из выбранного источника (файловый менеджер или браузер) и установите APK.
 3. При первом запуске приложение само подключит проверенный русский плейлист «Щёлкун · Проверенный». При желании в меню «Плейлист» можно выбрать другой общедоступный плейлист, загрузить свой файл или ссылку.
 
