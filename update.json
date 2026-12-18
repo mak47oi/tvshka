@@ -1,7 +1,7 @@
 {
-  "versionCode": 24,
-  "versionName": "0.9.5",
-  "apkUrl": "https://raw.githubusercontent.com/mak47oi/tvshka/main/releases/TVSHKA_0.9.5.apk",
-  "sha256": "3f43ed2e2954bce6b755fd9b0f7da5953d2422be23f0c00b09ea6c423af0b94f",
-  "notes": "Два готовых плейлиста объединены в один общий «ТВшка · Проверенный»: 368 рабочих каналов, у всех логотипы, у 308 телепрограмма по url-tvg. Встроенный плейлист в APK обновлён."
+  "versionCode": 25,
+  "versionName": "0.9.6",
+  "apkUrl": "https://raw.githubusercontent.com/mak47oi/tvshka/main/releases/TVSHKA_0.9.6.apk",
+  "sha256": "65205bf64f455080d0c69eddb15d3bd2b1386448526d8c79b9eebafe45aa28cd",
+  "notes": "В общий плейлист «ТВшка · Проверенный» добавлены 45 каналов с найденными логотипами (Record — 15 станций и др.), убраны дубли потоков. Итого 411 каналов, у всех логотипы, у 319 — телепрограмма по url-tvg. Встроенный плейлист в APK обновлён."
 }
