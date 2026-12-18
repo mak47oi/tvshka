@@ -1,7 +1,7 @@
 {
-  "versionCode": 22,
-  "versionName": "0.9.3",
-  "apkUrl": "https://raw.githubusercontent.com/mak47oi/tvshka/main/releases/TVSHKA_0.9.3.apk",
-  "sha256": "87199203402c5f6fb9a5fcf87ffe5657978a7660c55bf2eb804e0587738af9d0",
-  "notes": "Автоматическая загрузка телепрограммы: приложение читает url-tvg или x-tvg-url из плейлиста, скачивает XMLTV и обновляет программу в фоне (раз в 12 часов или при смене источника)."
+  "versionCode": 23,
+  "versionName": "0.9.4",
+  "apkUrl": "https://raw.githubusercontent.com/mak47oi/tvshka/main/releases/TVSHKA_0.9.4.apk",
+  "sha256": "5f5cfe166135179f6adce0b7cc3653a485df3416e06bee22166f03ae62b7f105",
+  "notes": "Готовых плейлистов теперь два: «ТВшка · Проверенный» и новый «ТВшка · Открытый» (только рабочие каналы, у всех логотипы и телепрограмма). Пресеты IPTV-org и Free-TV убраны."
 }
