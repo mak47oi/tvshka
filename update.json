@@ -1,7 +1,7 @@
 {
-  "versionCode": 15,
-  "versionName": "0.7.2",
-  "apkUrl": "https://raw.githubusercontent.com/mak47oi/shchelkun-tv/main/releases/Shchelkun_0.7.2.apk",
-  "sha256": "a11c89a1fe0c6343228c7a2621f3e587aeda9f9654ee612e007b6df2a7837520",
-  "notes": "Проверка установки обновления через встроенный установщик."
+  "versionCode": 16,
+  "versionName": "0.8.0",
+  "apkUrl": "https://raw.githubusercontent.com/mak47oi/shchelkun-tv/main/releases/Shchelkun_0.8.0.apk",
+  "sha256": "14eb3bda97a5e81d4f76b79667f32a171c3b655921991a16e688c51ed8ddbd46",
+  "notes": "В шапке — иконка-маскот вместо текста, убрана подпись «ИНТЕРНЕТ-ТВ». Новый экран «О программе»: версия, ручная проверка обновлений и список изменений."
 }
