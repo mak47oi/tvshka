@@ -1,7 +1,7 @@
 {
-  "versionCode": 23,
-  "versionName": "0.9.4",
-  "apkUrl": "https://raw.githubusercontent.com/mak47oi/tvshka/main/releases/TVSHKA_0.9.4.apk",
-  "sha256": "5f5cfe166135179f6adce0b7cc3653a485df3416e06bee22166f03ae62b7f105",
-  "notes": "Готовых плейлистов теперь два: «ТВшка · Проверенный» и новый «ТВшка · Открытый» (только рабочие каналы, у всех логотипы и телепрограмма). Пресеты IPTV-org и Free-TV убраны."
+  "versionCode": 24,
+  "versionName": "0.9.5",
+  "apkUrl": "https://raw.githubusercontent.com/mak47oi/tvshka/main/releases/TVSHKA_0.9.5.apk",
+  "sha256": "3f43ed2e2954bce6b755fd9b0f7da5953d2422be23f0c00b09ea6c423af0b94f",
+  "notes": "Два готовых плейлиста объединены в один общий «ТВшка · Проверенный»: 368 рабочих каналов, у всех логотипы, у 308 телепрограмма по url-tvg. Встроенный плейлист в APK обновлён."
 }
