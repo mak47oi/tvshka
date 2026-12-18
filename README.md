@@ -7,20 +7,6 @@
     <img src="https://img.shields.io/badge/categories-12-4CC9F0" alt="Categories">
     <img src="https://img.shields.io/badge/EPG-330-FFC857" alt="EPG">
   </p>
-  <p>
-    <img src="https://img.shields.io/badge/%D0%9E%D1%81%D0%BD%D0%BE%D0%B2%D0%BD%D1%8B%D0%B5-53-4CC9F0" alt="Основные">
-    <img src="https://img.shields.io/badge/%D0%9D%D0%BE%D0%B2%D0%BE%D1%81%D1%82%D0%B8-24-4CC9F0" alt="Новости">
-    <img src="https://img.shields.io/badge/%D0%9A%D0%B8%D0%BD%D0%BE-68-4CC9F0" alt="Кино">
-    <img src="https://img.shields.io/badge/%D0%A1%D0%BF%D0%BE%D1%80%D1%82-32-4CC9F0" alt="Спорт">
-    <img src="https://img.shields.io/badge/%D0%94%D0%B5%D1%82%D1%8F%D0%BC-26-4CC9F0" alt="Детям">
-    <img src="https://img.shields.io/badge/%D0%9C%D1%83%D0%B7%D1%8B%D0%BA%D0%B0-39-4CC9F0" alt="Музыка">
-    <img src="https://img.shields.io/badge/%D0%9F%D0%BE%D0%B7%D0%BD%D0%B0%D0%B2%D0%B0%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D1%8B%D0%B5-48-4CC9F0" alt="Познавательные">
-    <img src="https://img.shields.io/badge/%D0%A5%D0%BE%D0%B1%D0%B1%D0%B8-16-4CC9F0" alt="Хобби">
-    <img src="https://img.shields.io/badge/%D0%A0%D0%B0%D0%B7%D0%B2%D0%BB%D0%B5%D1%87%D0%B5%D0%BD%D0%B8%D1%8F-53-4CC9F0" alt="Развлечения">
-    <img src="https://img.shields.io/badge/%D0%A0%D0%B5%D0%BB%D0%B8%D0%B3%D0%B8%D1%8F-10-4CC9F0" alt="Религия">
-    <img src="https://img.shields.io/badge/%D0%9E%D0%B1%D1%89%D0%B8%D0%B5-21-4CC9F0" alt="Общие">
-    <img src="https://img.shields.io/badge/%D0%A0%D0%B5%D0%B3%D0%B8%D0%BE%D0%BD%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D0%B5-32-4CC9F0" alt="Региональные">
-  </p>
 </div>
 
 **ТВшка** — лёгкое Android TV IPTV-приложение: категории, плитки каналов с логотипами, живое превью, телепрограмма и HLS-плеер. Без рекламы и лишних зависимостей.
