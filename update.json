@@ -1,7 +1,7 @@
 {
-  "versionCode": 25,
-  "versionName": "0.9.6",
-  "apkUrl": "https://raw.githubusercontent.com/mak47oi/tvshka/main/releases/TVSHKA_0.9.6.apk",
-  "sha256": "65205bf64f455080d0c69eddb15d3bd2b1386448526d8c79b9eebafe45aa28cd",
-  "notes": "В общий плейлист «ТВшка · Проверенный» добавлены 45 каналов с найденными логотипами (Record — 15 станций и др.), убраны дубли потоков. Итого 411 каналов, у всех логотипы, у 319 — телепрограмма по url-tvg. Встроенный плейлист в APK обновлён."
+  "versionCode": 26,
+  "versionName": "0.9.7",
+  "apkUrl": "https://raw.githubusercontent.com/mak47oi/tvshka/main/releases/TVSHKA_0.9.7.apk",
+  "sha256": "a0b33f895934c16cd71a9c198f1b75d1702e106eecb5ef542241fa16f32f8d07",
+  "notes": "В общий плейлист «ТВшка · Проверенный» добавлены 11 проверенных спортивных каналов с логотипами и телепрограммой: Матч! Футбол 1 HD, Матч! Футбол 2 HD, Матч! Страна, Матч! Планета, КХЛ ТВ, KHL Prime HD, Хоккей ТВ HD, Eurosport 2 HD, Setanta Sports 1 HD, Setanta Sports 2 и Волейбол. Итого 422 канала (32 спортивных), у всех логотипы, у 330 — EPG. Встроенный плейлист в APK обновлён."
 }
